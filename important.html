@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>〇〇（会社名）｜重要事項説明</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">〇〇（会社名）</a>
+      <nav>
+        <a class="nav-link" data-nav href="./index.html">ホーム</a>
+        <a class="nav-link" data-nav href="./about.html">概要</a>
+        <a class="nav-link" data-nav href="./important.html">重要事項説明</a>
+        <a class="nav-link" data-nav href="./privacy.html">プライバシーポリシー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>重要事項説明</h1>
+    <p class="muted">重要事項説明書（PDF）を掲載しています。表示できない場合はダウンロードしてご確認ください。</p>
+
+    <div class="actions">
+      <a class="btn" href="./important.pdf" target="_blank" rel="noreferrer">PDFを新しいタブで開く</a>
+      <a class="btn" href="./important.pdf" download>PDFをダウンロード</a>
+    </div>  
+
+    <div class="pdf-box">
+      <!-- ブラウザによっては埋め込み表示できないので、上のリンクを併設 -->
+      <iframe class="pdf-frame" src="./important.pdf" title="重要事項説明書PDF"></iframe>
+    </div>
+
+    <p class="muted" style="margin-top:10px;">
+      ※iPhone等で表示できない場合は「PDFを新しいタブで開く」または「ダウンロード」をご利用ください。
+    </p>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> 〇〇（会社名）</div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
